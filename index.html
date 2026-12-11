@@ -250,7 +250,7 @@
             </button>
 
             <p class="text-[11px] text-alabaster-200/60 mt-3">
-                4 páginas interactivas con música de fondo
+                3 páginas interactivas con música de fondo
             </p>
         </div>
     </div>
@@ -275,19 +275,18 @@
     <!-- =============================================================== -->
     <div class="magazine-deck">
 
-        <!-- BARRA SUPERIOR FIJA: PROGRESO DE 4 PÁGINAS + VINILO MÚSICA -->
+        <!-- BARRA SUPERIOR FIJA: PROGRESO DE 3 PÁGINAS + VINILO MÚSICA -->
         <header class="relative z-30 px-4 pt-3.5 pb-2.5 bg-gradient-to-b from-velvet-950/90 via-velvet-950/65 to-transparent">
-            <!-- 4 segmentos clicables -->
-            <div class="grid grid-cols-4 gap-2 mb-2.5" role="tablist" aria-label="Páginas de la invitación">
+            <!-- 3 segmentos clicables -->
+            <div class="grid grid-cols-3 gap-2 mb-2.5" role="tablist" aria-label="Páginas de la invitación">
                 <button type="button" class="progress-seg is-current" data-goto="0" aria-label="Página 1: Portada"><div class="progress-seg-fill"></div></button>
-                <button type="button" class="progress-seg" data-goto="1" aria-label="Página 2: Acto"><div class="progress-seg-fill"></div></button>
-                <button type="button" class="progress-seg" data-goto="2" aria-label="Página 3: Colegio"><div class="progress-seg-fill"></div></button>
-                <button type="button" class="progress-seg" data-goto="3" aria-label="Página 4: Cena"><div class="progress-seg-fill"></div></button>
+                <button type="button" class="progress-seg" data-goto="1" aria-label="Página 2: Invitación"><div class="progress-seg-fill"></div></button>
+                <button type="button" class="progress-seg" data-goto="2" aria-label="Página 3: Ubicación"><div class="progress-seg-fill"></div></button>
             </div>
 
             <div class="flex items-center justify-between">
                 <div class="flex items-center gap-2">
-                    <span id="page-counter" class="font-display text-[11px] font-semibold tracking-[0.22em] text-gilt-300">01 / 04</span>
+                    <span id="page-counter" class="font-display text-[11px] font-semibold tracking-[0.22em] text-gilt-300">01 / 03</span>
                     <span class="w-1 h-1 rounded-full bg-gilt-400/70"></span>
                     <span id="page-title-label" class="text-[10.5px] uppercase tracking-[0.22em] text-alabaster-100/85 font-medium">Portada</span>
                 </div>
@@ -340,7 +339,7 @@
             <!-- ======================================================= -->
             <!-- PÁGINA 2: DEDICATORIA, FECHA Y CUENTA REGRESIVA (MARFIL)-->
             <!-- ======================================================= -->
-            <section class="mag-page bg-alabaster-100 text-velvet-900 px-6 py-5 flex flex-col justify-center" data-page="1" data-label="Acto">
+            <section class="mag-page bg-alabaster-100 text-velvet-900 px-6 py-5 flex flex-col justify-center" data-page="1" data-label="Invitación">
                 <div class="space-y-4 my-auto">
                     <!-- Mini retrato + dedicatoria -->
                     <div class="flex items-center gap-3">
@@ -402,136 +401,72 @@
             </section>
 
             <!-- ======================================================= -->
-            <!-- PÁGINA 3: UBICACIÓN DEL COLEGIO Y QR                    -->
+            <!-- PÁGINA 3: UBICACIÓN, QR, TARJETA OFICIAL Y "¡TE ESPERO!"-->
             <!-- ======================================================= -->
-            <section class="mag-page bg-gradient-to-b from-velvet-950 via-velvet-900 to-velvet-950 px-5 py-5 flex flex-col justify-center" data-page="2" data-label="Colegio">
-                <div class="space-y-4 my-auto text-center">
+            <section class="mag-page bg-gradient-to-b from-velvet-950 via-velvet-900 to-velvet-950 px-5 py-5 flex flex-col justify-center" data-page="2" data-label="Ubicación">
+                <div class="space-y-3.5 my-auto text-center">
                     <div>
                         <p class="text-[9.5px] font-semibold uppercase tracking-[0.32em] text-gilt-300">
                             ✦ Lugar del Acto de Graduación ✦
                         </p>
-                        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-alabaster-50 leading-tight mt-0.5">
+                        <h2 class="font-editorial text-3xl font-semibold text-alabaster-50 leading-tight mt-0.5">
                             Colegio Nacional Ayacucho
                         </h2>
-                        <p class="text-[11px] uppercase tracking-[0.2em] text-alabaster-200/75 mt-1">
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-alabaster-200/75 mt-0.5">
                             Viernes 11 de Dic · 18:00 hrs. · Santa Cruz, Bolivia
                         </p>
                     </div>
 
                     <!-- QR + Botones -->
-                    <div class="rounded-3xl border border-gilt-400/35 bg-velvet-950/75 p-5 shadow-2xl">
-                        <div class="inline-block p-2.5 rounded-2xl bg-white shadow-lg">
-                            <div id="location-qrcode" class="w-[144px] h-[144px] flex items-center justify-center"></div>
+                    <div class="rounded-3xl border border-gilt-400/35 bg-velvet-950/75 p-4 shadow-2xl">
+                        <div class="inline-block p-2 rounded-2xl bg-white shadow-lg">
+                            <div id="location-qrcode" class="w-[132px] h-[132px] flex items-center justify-center"></div>
                         </div>
-                        <p class="text-[11px] text-alabaster-200/80 mt-3">
-                            Escanea para ver la ubicación exacta del colegio en Google Maps
+                        <p class="text-[10.5px] text-alabaster-200/75 mt-2">
+                            Escanea para ver la ubicación del colegio en Google Maps
                         </p>
 
-                        <div class="mt-4 space-y-2.5">
+                        <div class="mt-3 grid grid-cols-2 gap-2">
                             <a href="https://maps.app.goo.gl/VJqZgQPZT9DyzyFJ9?g_st=aw"
                                target="_blank" rel="noopener noreferrer"
-                               class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-gilt-500 via-gilt-300 to-gilt-400 text-velvet-950 font-bold text-xs uppercase tracking-[0.16em] flex items-center justify-center gap-2 shadow-lg hover:brightness-105 transition">
-                                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                               class="py-2.5 px-3 rounded-xl bg-gradient-to-r from-gilt-500 via-gilt-300 to-gilt-400 text-velvet-950 font-bold text-[10.5px] uppercase tracking-[0.14em] flex items-center justify-center gap-1.5 shadow hover:brightness-105 transition">
+                                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
                                 </svg>
-                                <span>Abrir en Google Maps</span>
+                                <span>Google Maps</span>
                             </a>
 
                             <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Acto+de+Graduaci%C3%B3n+2026+-+Isabel+Daniela+Rodr%C3%ADguez+Pantoja&dates=20261211T220000Z/20261212T020000Z&details=Ser%C3%A1+un+honor+contar+con+tu+presencia+en+el+acto+de+graduaci%C3%B3n+de+Isabel+Daniela+Rodr%C3%ADguez+Pantoja+en+el+Colegio+Nacional+Ayacucho.+%C2%A1Te+espero!&location=Colegio+Nacional+Ayacucho%2C+Santa+Cruz%2C+Bolivia"
                                target="_blank" rel="noopener noreferrer"
-                               class="w-full py-3 px-4 rounded-xl border border-gilt-400/45 bg-velvet-900/60 hover:bg-velvet-800/75 text-gilt-200 font-semibold text-xs uppercase tracking-[0.16em] flex items-center justify-center gap-2 transition">
-                                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
-                                </svg>
-                                <span>Agendar Acto en Calendar</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ======================================================= -->
-            <!-- PÁGINA 4: CENA DE CELEBRACIÓN (SALÓN LOS JARDINES)      -->
-            <!-- ======================================================= -->
-            <section class="mag-page bg-alabaster-100 text-velvet-900 px-5 py-5 flex flex-col justify-center" data-page="3" data-label="Cena">
-                <div class="space-y-3.5 my-auto text-center">
-                    <div>
-                        <p class="text-[9.5px] font-bold uppercase tracking-[0.32em] text-gilt-600">
-                            ✦ Recepción &amp; Celebración ✦
-                        </p>
-                        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-velvet-900 leading-tight mt-0.5">
-                            Cena de Graduación
-                        </h2>
-                        <p class="font-editorial italic text-base text-velvet-700 mt-0.5">
-                            Isabel Daniela Rodríguez Pantoja
-                        </p>
-                    </div>
-
-                    <!-- Tarjeta editorial de datos de la cena -->
-                    <div class="rounded-3xl bg-white border border-gilt-400/50 shadow-md p-4 space-y-3">
-                        <!-- Fecha -->
-                        <div class="flex items-center justify-center gap-3.5">
-                            <span class="font-display text-[11px] tracking-[0.2em] uppercase text-velvet-800 border-y border-velvet-800/25 py-1 px-2">Sábado</span>
-                            <span class="font-editorial font-bold text-5xl text-velvet-800 leading-none">20</span>
-                            <span class="font-display text-[11px] tracking-[0.2em] uppercase text-velvet-800 border-y border-velvet-800/25 py-1 px-2">Dic · 2026</span>
-                        </div>
-
-                        <!-- Hora y Lugar -->
-                        <div class="grid grid-cols-2 gap-2 pt-2 border-t border-gilt-400/25 text-center">
-                            <div class="rounded-xl bg-alabaster-100/90 p-2.5">
-                                <p class="text-[9px] uppercase tracking-[0.2em] text-gilt-600 font-bold">Hora</p>
-                                <p class="font-editorial font-bold text-lg text-velvet-900 leading-tight mt-0.5">18:00 hrs.</p>
-                            </div>
-                            <div class="rounded-xl bg-alabaster-100/90 p-2.5">
-                                <p class="text-[9px] uppercase tracking-[0.2em] text-gilt-600 font-bold">Lugar</p>
-                                <p class="font-editorial font-bold text-base text-velvet-900 leading-tight mt-0.5">Salón Los Jardines</p>
-                                <p class="text-[9.5px] text-velvet-700/80">Santa Cruz, Bolivia</p>
-                            </div>
-                        </div>
-
-                        <!-- Botones de acción de la Cena -->
-                        <div class="grid grid-cols-2 gap-2 pt-1">
-                            <a href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Los+Jardines+Santa+Cruz+Bolivia"
-                               target="_blank" rel="noopener noreferrer"
-                               class="py-2.5 px-3 rounded-xl bg-velvet-900 hover:bg-velvet-800 text-gilt-200 font-semibold text-[10.5px] uppercase tracking-[0.14em] flex items-center justify-center gap-1.5 shadow transition">
-                                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
-                                </svg>
-                                <span>Ver Mapa</span>
-                            </a>
-
-                            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cena+de+Graduaci%C3%B3n+2026+-+Isabel+Daniela+Rodr%C3%ADguez+Pantoja&dates=20261220T220000Z/20261221T030000Z&details=Cena+de+celebraci%C3%B3n+de+graduaci%C3%B3n+de+Isabel+Daniela+Rodr%C3%ADguez+Pantoja.+%C2%A1Te+espero!&location=Sal%C3%B3n+Los+Jardines%2C+Santa+Cruz%2C+Bolivia"
-                               target="_blank" rel="noopener noreferrer"
-                               class="py-2.5 px-3 rounded-xl bg-alabaster-200 hover:bg-alabaster-200/80 border border-gilt-500/45 text-velvet-900 font-semibold text-[10.5px] uppercase tracking-[0.14em] flex items-center justify-center gap-1.5 transition">
+                               class="py-2.5 px-3 rounded-xl border border-gilt-400/45 bg-velvet-900/60 hover:bg-velvet-800/75 text-gilt-200 font-semibold text-[10.5px] uppercase tracking-[0.14em] flex items-center justify-center gap-1.5 transition">
                                 <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
                                 </svg>
-                                <span>Agendar Cena</span>
+                                <span>Agendar</span>
                             </a>
                         </div>
 
-                        <!-- Tarjeta oficial -->
-                        <div class="pt-2 border-t border-gilt-400/25 flex items-center justify-center gap-4 text-[11px]">
+                        <!-- Acciones rápidas de la tarjeta oficial -->
+                        <div class="mt-2.5 pt-2.5 border-t border-gilt-400/20 flex items-center justify-center gap-4 text-[11px]">
                             <button id="open-card-modal-btn" type="button"
-                                    class="text-velvet-800 hover:text-gilt-600 underline underline-offset-4 font-semibold cursor-pointer transition">
+                                    class="text-gilt-300 hover:text-gilt-200 underline underline-offset-4 font-medium cursor-pointer transition">
                                 Ver tarjeta oficial
                             </button>
-                            <span class="text-gilt-400">·</span>
+                            <span class="text-gilt-400/40">·</span>
                             <a href="preview.jpg" download="Invitacion-Graduacion-Isabel-Daniela.jpg"
-                               class="text-velvet-700 hover:text-velvet-900 underline underline-offset-4 font-medium transition">
+                               class="text-alabaster-200/85 hover:text-alabaster-50 underline underline-offset-4 font-medium transition">
                                 Descargar tarjeta
                             </a>
                         </div>
                     </div>
 
-                    <!-- Cierre emotivo final -->
-                    <div class="rounded-2xl bg-velvet-950 text-alabaster-50 px-5 py-3.5 border border-gilt-400/45 shadow-lg">
-                        <p class="font-editorial italic text-[15px] sm:text-base text-alabaster-100/95 leading-snug">
-                            Tu presencia hará aún más especial este gran logro.
+                    <!-- Cierre emotivo -->
+                    <div class="pt-1">
+                        <p class="font-editorial italic text-base text-alabaster-100/90 leading-snug">
+                            Tu presencia en este acto hará aún más especial este gran logro.
                         </p>
-                        <p class="font-script text-[2.5rem] gilt-gradient leading-tight">
+                        <p class="font-script text-[2.7rem] gilt-gradient leading-tight">
                             ¡Te espero!
                         </p>
                     </div>
@@ -728,8 +663,8 @@
                     if (typeof QRCode !== 'undefined') {
                         new QRCode(container, {
                             text: MAPS_EXACT_URL,
-                            width: 144,
-                            height: 144,
+                            width: 132,
+                            height: 132,
                             colorDark: '#27050f',
                             colorLight: '#ffffff',
                             correctLevel: QRCode.CorrectLevel.M
@@ -744,9 +679,9 @@
 
             function renderFallbackQR(container) {
                 const img = document.createElement('img');
-                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=144x144&color=27050f&bgcolor=ffffff&data=${encodeURIComponent(MAPS_EXACT_URL)}`;
+                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=132x132&color=27050f&bgcolor=ffffff&data=${encodeURIComponent(MAPS_EXACT_URL)}`;
                 img.alt = 'Código QR de ubicación en Google Maps';
-                img.className = 'w-[144px] h-[144px] rounded-md';
+                img.className = 'w-[132px] h-[132px] rounded-md';
                 container.appendChild(img);
             }
 

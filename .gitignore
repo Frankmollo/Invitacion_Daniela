@@ -1,0 +1,9 @@
+# Archivos originales de WhatsApp (ya optimizados en foto-daniela.jpg y preview.jpg)
+WhatsApp Image*.jpeg
+WhatsApp Video*.mp4
+
+# Archivos temporales del sistema y scripts locales
+.DS_Store
+Thumbs.db
+*.py
+__pycache__/

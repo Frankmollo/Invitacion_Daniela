@@ -19,6 +19,9 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://invitacion-isabel-daniela.onrender.com/preview.jpg">
 
+    <!-- Precarga prioritaria de la música para inicio instantáneo -->
+    <link rel="preload" href="musica.mp3" as="audio" type="audio/mpeg">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -269,8 +272,8 @@
 </head>
 <body class="font-sans antialiased min-h-screen flex flex-col items-center justify-center selection:bg-gold-400/30 selection:text-burgundy-900">
 
-    <!-- Música de fondo opcional (agrega un archivo musica.mp3 en esta misma carpeta para activarla) -->
-    <audio id="bg-music" src="musica.mp3" preload="metadata" loop playsinline></audio>
+    <!-- Música de fondo de la invitación -->
+    <audio id="bg-music" src="musica.mp3" preload="auto" loop playsinline></audio>
 
     <!-- Canvas de partículas doradas flotantes y destellos de celebración -->
     <canvas id="gold-particles" aria-hidden="true"></canvas>
@@ -368,7 +371,7 @@
                         </svg>
                     </button>
                     <p class="text-[11px] text-burgundy-800/80">
-                        Toca para abrir tu invitación ✦
+                        Toca para abrir tu invitación con música ♪
                     </p>
                 </div>
             </div>
@@ -1066,23 +1069,25 @@
             }
 
             /* ---------------------------------------------------------
-             * 9. MÚSICA DE FONDO OPCIONAL (musica.mp3)
+             * 9. MÚSICA DE FONDO — AUDIO LOCAL MP3 (musica.mp3)
+             *    Autoplay cuando el navegador lo permite + inicio
+             *    garantizado al primer toque (iOS / Android / WhatsApp)
              * --------------------------------------------------------- */
             const bgMusic = document.getElementById('bg-music');
             const musicToggleBtn = document.getElementById('music-toggle-btn');
             const musicBtnLabel = document.getElementById('music-btn-label');
 
             let isMusicPlaying = false;
-            let hasMusicError = false;
+            let userPausedManually = false;
 
             if (bgMusic) {
                 bgMusic.volume = 0.75;
-                bgMusic.addEventListener('playing', () => updateMusicUI(true));
-                bgMusic.addEventListener('pause', () => updateMusicUI(false));
-                bgMusic.addEventListener('error', () => {
-                    hasMusicError = true;
-                    updateMusicUI(false);
+                bgMusic.addEventListener('playing', () => {
+                    updateMusicUI(true);
+                    removeAutoplayUnlockListeners();
                 });
+                bgMusic.addEventListener('pause', () => updateMusicUI(false));
+                bgMusic.addEventListener('error', () => updateMusicUI(false));
             }
 
             function updateMusicUI(playing) {
@@ -1093,29 +1098,76 @@
                 musicToggleBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
             }
 
+            function removeAutoplayUnlockListeners() {
+                ['click', 'touchend', 'keydown'].forEach((evt) => {
+                    document.removeEventListener(evt, unlockAutoplayOnGesture, true);
+                });
+            }
+
             function startInvitationMusic(showFeedback) {
-                if (!bgMusic || hasMusicError) {
-                    if (showFeedback) showToast('Agrega un archivo musica.mp3 para activar la música');
-                    return;
-                }
+                if (!bgMusic) return;
+                userPausedManually = false;
                 bgMusic.muted = false;
                 bgMusic.volume = 0.75;
                 const playPromise = bgMusic.play();
                 if (playPromise && typeof playPromise.then === 'function') {
                     playPromise.then(() => {
                         updateMusicUI(true);
+                        removeAutoplayUnlockListeners();
                         if (showFeedback) showToast('♪ Música activada');
                     }).catch(() => {
                         updateMusicUI(false);
-                        if (showFeedback) showToast('Agrega musica.mp3 o toca de nuevo para activar');
+                        if (showFeedback) showToast('Toca de nuevo para activar la música');
                     });
+                } else {
+                    updateMusicUI(!bgMusic.paused);
+                    if (!bgMusic.paused) {
+                        removeAutoplayUnlockListeners();
+                        if (showFeedback) showToast('♪ Música activada');
+                    }
                 }
             }
 
             function pauseInvitationMusic(showFeedback) {
+                userPausedManually = true;
+                removeAutoplayUnlockListeners();
                 if (bgMusic) bgMusic.pause();
                 updateMusicUI(false);
                 if (showFeedback) showToast('Música pausada');
+            }
+
+            function attemptAutoPlay() {
+                if (!bgMusic || userPausedManually || isMusicPlaying) return;
+                bgMusic.muted = false;
+                bgMusic.volume = 0.75;
+                const p = bgMusic.play();
+                if (p && typeof p.then === 'function') {
+                    p.then(() => {
+                        updateMusicUI(true);
+                        removeAutoplayUnlockListeners();
+                    }).catch(() => {
+                        // Política de autoplay: sonará al primer toque/clic
+                    });
+                }
+            }
+
+            function unlockAutoplayOnGesture(e) {
+                if (userPausedManually || isMusicPlaying) {
+                    removeAutoplayUnlockListeners();
+                    return;
+                }
+                if (musicToggleBtn && musicToggleBtn.contains(e.target)) return;
+                startInvitationMusic(false);
+            }
+
+            ['click', 'touchend', 'keydown'].forEach((evt) => {
+                document.addEventListener(evt, unlockAutoplayOnGesture, true);
+            });
+
+            attemptAutoPlay();
+            if (bgMusic) {
+                bgMusic.addEventListener('loadeddata', attemptAutoPlay, { once: true });
+                bgMusic.addEventListener('canplay', attemptAutoPlay, { once: true });
             }
 
             if (musicToggleBtn) {
@@ -1142,6 +1194,7 @@
                 initAmbientParticles();
                 animateParticles();
                 renderLocationQR();
+                attemptAutoPlay();
             };
         })();
     </script>

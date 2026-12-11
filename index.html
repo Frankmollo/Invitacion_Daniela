@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>Invitación | Graduación — Isabel Daniela Rodríguez Pantoja</title>
+    <title>Isabel Daniela · Graduación 2026</title>
     <meta name="description" content="Estás cordialmente invitado a mi Graduación. Isabel Daniela Rodríguez Pantoja · Sábado, 20 de Diciembre de 2026 · 18:00 hrs. · Salón Los Jardines, Santa Cruz, Bolivia.">
 
-    <!-- Metadatos Open Graph para vista previa al compartir en WhatsApp -->
+    <!-- Metadatos Open Graph para WhatsApp -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://invitacion-isabel-daniela.onrender.com/">
-    <meta property="og:title" content="Invitación | Graduación — Isabel Daniela Rodríguez Pantoja">
-    <meta property="og:description" content="Sábado, 20 de Diciembre de 2026 · 18:00 hrs. · Salón Los Jardines (Santa Cruz, Bolivia). Toca para abrir tu invitación.">
+    <meta property="og:title" content="Graduación 2026 | Isabel Daniela Rodríguez Pantoja">
+    <meta property="og:description" content="Sábado, 20 de Diciembre de 2026 · 18:00 hrs. · Salón Los Jardines (Santa Cruz, Bolivia). Desliza para ver tu invitación.">
     <meta property="og:image" content="https://invitacion-isabel-daniela.onrender.com/preview.jpg">
     <meta property="og:image:secure_url" content="https://invitacion-isabel-daniela.onrender.com/preview.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -19,54 +19,51 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://invitacion-isabel-daniela.onrender.com/preview.jpg">
 
-    <!-- Precarga prioritaria de la música para inicio instantáneo -->
+    <!-- Precarga de audio -->
     <link rel="preload" href="musica.mp3" as="audio" type="audio/mpeg">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Librería QRCode.js vía CDN -->
+    <!-- QRCode.js -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 
-    <!-- Google Fonts: Great Vibes, Cormorant Garamond y Montserrat -->
+    <!-- Google Fonts: Cinzel, Cormorant Garamond, Great Vibes y Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        wine: {
-                            950: '#1f040b',
-                            900: '#3f0817',
-                            800: '#590d22',
-                            700: '#74122d',
-                            600: '#8f1d3b',
-                            500: '#a92c4d',
-                            100: '#f9ecef',
-                            50: '#fdf6f8',
+                        velvet: {
+                            950: '#140308',
+                            900: '#27050f',
+                            800: '#420919',
+                            700: '#651027',
+                            600: '#851835',
+                            500: '#a82648',
                         },
-                        ivory: {
-                            50: '#fffdf9',
-                            100: '#fbf6ec',
-                            200: '#f3eadb',
-                            300: '#e5d5bc',
+                        alabaster: {
+                            50: '#fffefb',
+                            100: '#faf5ec',
+                            200: '#f1e7d6',
                         },
-                        champagne: {
-                            200: '#f8ecc9',
-                            300: '#edd393',
+                        gilt: {
+                            200: '#faefc9',
+                            300: '#ebd291',
                             400: '#d4af37',
-                            500: '#be953d',
-                            600: '#9c7426',
-                            700: '#785517',
+                            500: '#b89030',
+                            600: '#8d691d',
                         }
                     },
                     fontFamily: {
+                        display: ['"Cinzel"', 'serif'],
+                        editorial: ['"Cormorant Garamond"', 'serif'],
                         script: ['"Great Vibes"', 'cursive'],
-                        serif: ['"Cormorant Garamond"', 'serif'],
-                        sans: ['"Montserrat"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
                     }
                 }
             }
@@ -75,198 +72,80 @@
 
     <style>
         body {
-            padding-top: env(safe-area-inset-top, 0px);
-            padding-bottom: env(safe-area-inset-bottom, 0px);
-            padding-left: env(safe-area-inset-left, 0px);
-            padding-right: env(safe-area-inset-right, 0px);
-            background-color: #1f040b;
-            background-image:
-                radial-gradient(ellipse at 50% 0%, rgba(143, 29, 59, 0.42) 0%, transparent 58%),
-                radial-gradient(circle at 12% 88%, rgba(212, 175, 55, 0.16) 0%, transparent 45%),
-                radial-gradient(circle at 88% 72%, rgba(116, 18, 45, 0.35) 0%, transparent 45%);
-            color: #3f0817;
+            background-color: #0d0205;
+            color: #faf5ec;
             overflow-x: hidden;
             -webkit-tap-highlight-color: transparent;
         }
 
-        /* Textos con brillo metálico */
-        .text-gold-foil {
-            background: linear-gradient(135deg, #875f18 0%, #c89f43 32%, #f7e4ad 52%, #b98c30 78%, #7d5714 100%);
+        /* Folio editorial centrado en escritorio, pantalla completa en móvil */
+        .magazine-shell {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: #140308;
+            box-shadow: 0 0 80px rgba(0, 0, 0, 0.85);
+            position: relative;
+        }
+
+        /* Texto dorado metálico */
+        .gilt-gradient {
+            background: linear-gradient(125deg, #c39a3c 0%, #faefc9 42%, #d4af37 68%, #9d7522 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
 
-        .text-wine-velvet {
-            background: linear-gradient(135deg, #2d0510 0%, #661027 50%, #921e3d 78%, #3f0817 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
+        /* Telón cinematográfico de bienvenida */
+        #cinema-curtain {
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s;
         }
-
-        /* Papel marfil texturizado sutil */
-        .paper-sheet {
-            background:
-                radial-gradient(circle at top right, rgba(237, 211, 147, 0.16), transparent 42%),
-                radial-gradient(circle at bottom left, rgba(143, 29, 59, 0.08), transparent 45%),
-                linear-gradient(180deg, #fffdf9 0%, #fbf6ec 52%, #fffdf9 100%);
-            box-shadow: 0 28px 65px -16px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(212, 175, 55, 0.42);
-        }
-
-        /* =========================================================
-         * PORTADA ÚNICA: SOBRE DE GALA CON SOLAPA EN V Y SELLO CERA
-         * ========================================================= */
-        #envelope-overlay {
-            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.8s;
-        }
-        #envelope-overlay.is-opened {
-            opacity: 0 !important;
-            transform: scale(1.06) !important;
-            visibility: hidden !important;
-            pointer-events: none !important;
-            display: none !important;
-        }
-
-        .envelope-flap {
-            clip-path: polygon(0 0, 100% 0, 50% 100%);
-            background: linear-gradient(180deg, #590d22 0%, #3f0817 75%, #2e0510 100%);
-        }
-
-        .wax-seal {
-            background: radial-gradient(circle at 32% 28%, #b32b4d 0%, #74122d 52%, #430818 85%, #2b040f 100%);
-            box-shadow:
-                0 10px 24px rgba(0, 0, 0, 0.48),
-                inset 0 2px 6px rgba(255, 224, 232, 0.35),
-                inset 0 -4px 8px rgba(31, 4, 11, 0.7),
-                0 0 0 3px rgba(212, 175, 55, 0.55);
-            transition: transform 0.28s ease, box-shadow 0.28s ease;
-        }
-        .wax-seal:hover {
-            transform: scale(1.06);
-            box-shadow:
-                0 14px 30px rgba(0, 0, 0, 0.55),
-                0 0 0 5px rgba(212, 175, 55, 0.72);
-        }
-
-        @keyframes sealPulse {
-            0%, 100% { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.48), 0 0 0 0 rgba(212, 175, 55, 0.65); }
-            50% { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.48), 0 0 0 14px rgba(212, 175, 55, 0); }
-        }
-        .seal-pulse {
-            animation: sealPulse 2.3s infinite;
-        }
-
-        /* =========================================================
-         * ENCABEZADO ÚNICO: ARCO EDITORIAL DE RETRATO
-         * ========================================================= */
-        .arch-frame {
-            border-radius: 999px 999px 18px 18px;
-            background: linear-gradient(145deg, #f8ecc9 0%, #d4af37 45%, #74122d 100%);
-            padding: 3.5px;
-            box-shadow: 0 14px 30px -10px rgba(63, 8, 23, 0.42);
-        }
-        .arch-frame-inner {
-            border-radius: 999px 999px 15px 15px;
-            overflow: hidden;
-            border: 2.5px solid #fffdf9;
-        }
-
-        /* =========================================================
-         * PESTAÑAS ÚNICAS: BARRA EDITORIAL CON SUBRAYADO DORADO
-         * ========================================================= */
-        .nav-tab {
-            position: relative;
-            transition: color 0.25s ease, transform 0.2s ease;
-        }
-        .nav-tab::after {
-            content: '';
-            position: absolute;
-            left: 16%;
-            right: 16%;
-            bottom: 0;
-            height: 2.5px;
-            border-radius: 999px;
-            background: linear-gradient(90deg, #a92c4d, #d4af37, #a92c4d);
-            transform: scaleX(0);
-            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .nav-tab.active {
-            color: #3f0817;
-        }
-        .nav-tab.active::after {
-            transform: scaleX(1);
-        }
-        .nav-tab.active .tab-icon-wrap {
-            background: linear-gradient(135deg, #590d22 0%, #8f1d3b 100%);
-            color: #f8ecc9;
-            border-color: rgba(212, 175, 55, 0.7);
-            box-shadow: 0 6px 14px -4px rgba(89, 13, 34, 0.45);
-        }
-
-        /* Animación de paneles */
-        @keyframes panelReveal {
-            from { opacity: 0; transform: translateY(12px) scale(0.99); }
-            to { opacity: 1; transform: translateY(0) scale(1); }
-        }
-        .tab-panel { display: none; }
-        .tab-panel.active {
-            display: block;
-            animation: panelReveal 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-        }
-
-        /* =========================================================
-         * PESTAÑA 2 ÚNICA: TICKET PERFORADO DE UBICACIÓN Y QR
-         * ========================================================= */
-        .vip-ticket {
-            position: relative;
-            background: linear-gradient(180deg, #fffdf9 0%, #faf3e6 100%);
-            border: 1px solid rgba(190, 149, 61, 0.45);
-            box-shadow: 0 12px 26px -12px rgba(63, 8, 23, 0.25);
-        }
-        .ticket-notch-l,
-        .ticket-notch-r {
-            position: absolute;
-            width: 18px;
-            height: 18px;
-            border-radius: 999px;
-            background: #fbf6ec;
-            border: 1px solid rgba(190, 149, 61, 0.45);
-            top: 50%;
-            transform: translateY(-50%);
-        }
-        .ticket-notch-l { left: -10px; }
-        .ticket-notch-r { right: -10px; }
-
-        /* =========================================================
-         * BOTONES, PARTÍCULAS, TOAST Y ECUALIZADOR
-         * ========================================================= */
-        .btn-wine {
-            background: linear-gradient(135deg, #3f0817 0%, #74122d 55%, #3f0817 100%);
-            box-shadow: 0 10px 20px -6px rgba(63, 8, 23, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.16);
-            transition: transform 0.2s ease, filter 0.2s ease;
-        }
-        .btn-wine:hover { transform: translateY(-1.5px); filter: brightness(1.07); }
-
-        .btn-champagne {
-            background: linear-gradient(135deg, #9c7426 0%, #d4af37 50%, #be953d 100%);
-            box-shadow: 0 10px 20px -6px rgba(156, 116, 38, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.42);
-            transition: transform 0.2s ease, filter 0.2s ease;
-        }
-        .btn-champagne:hover { transform: translateY(-1.5px); filter: brightness(1.05); }
-
-        #gold-particles {
-            position: fixed;
-            inset: 0;
-            width: 100%;
-            height: 100%;
+        #cinema-curtain.is-dismissed {
+            opacity: 0;
+            transform: translateY(-28px) scale(1.03);
+            visibility: hidden;
             pointer-events: none;
-            z-index: 40;
         }
 
-        #toast-box {
-            transition: opacity 0.3s ease, transform 0.3s ease;
+        /* Animación de entrada al hacer scroll */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
         }
 
+        /* Botón flotante tipo disco vinilo de música */
+        @keyframes spinVinyl {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .vinyl-spin {
+            animation: spinVinyl 5.5s linear infinite;
+            animation-play-state: paused;
+        }
+        .vinyl-btn.is-playing .vinyl-spin {
+            animation-play-state: running;
+        }
+
+        /* Indicador de scroll suave */
+        @keyframes gentleBounce {
+            0%, 100% { transform: translateY(0); opacity: 0.7; }
+            50% { transform: translateY(7px); opacity: 1; }
+        }
+        .scroll-cue {
+            animation: gentleBounce 2.1s ease-in-out infinite;
+        }
+
+        /* Barra de progreso de lectura arriba */
+        #read-progress {
+            transform-origin: left;
+            transform: scaleX(0);
+        }
+
+        /* QR nítido */
         #location-qrcode img,
         #location-qrcode canvas {
             margin: 0 auto;
@@ -274,472 +153,390 @@
             border-radius: 6px;
         }
 
-        .music-bars {
-            display: inline-flex;
-            align-items: flex-end;
-            gap: 2px;
-            height: 12px;
-            width: 12px;
+        /* Partículas doradas sutiles */
+        #gala-sparks {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 35;
         }
-        .music-bars span {
-            display: block;
-            width: 2.5px;
-            border-radius: 999px;
-            background: #9c7426;
-            height: 4px;
-        }
-        .music-btn.is-playing .music-bars span:nth-child(1) { animation: barBounce 0.72s ease-in-out infinite; }
-        .music-btn.is-playing .music-bars span:nth-child(2) { animation: barBounce 0.56s ease-in-out 0.15s infinite; }
-        .music-btn.is-playing .music-bars span:nth-child(3) { animation: barBounce 0.82s ease-in-out 0.3s infinite; }
-        @keyframes barBounce {
-            0%, 100% { height: 3px; }
-            50% { height: 12px; }
+
+        #toast-box {
+            transition: opacity 0.3s ease, transform 0.3s ease;
         }
     </style>
 </head>
-<body class="font-sans antialiased min-h-screen flex flex-col items-center justify-center selection:bg-champagne-400/30 selection:text-wine-900">
+<body class="font-sans antialiased selection:bg-gilt-400/30 selection:text-alabaster-50">
 
-    <!-- Música de fondo -->
+    <!-- Audio de fondo -->
     <audio id="bg-music" src="musica.mp3" preload="auto" loop playsinline></audio>
 
-    <!-- Canvas de destellos dorados -->
-    <canvas id="gold-particles" aria-hidden="true"></canvas>
+    <!-- Destellos dorados sutiles -->
+    <canvas id="gala-sparks" aria-hidden="true"></canvas>
 
-    <!-- Toast de notificaciones -->
+    <!-- Barra fina de progreso de scroll -->
+    <div class="fixed top-0 left-0 right-0 h-[3px] z-[60] pointer-events-none">
+        <div id="read-progress" class="h-full bg-gradient-to-r from-velvet-500 via-gilt-400 to-gilt-200"></div>
+    </div>
+
+    <!-- Notificación Toast -->
     <div id="toast-box" role="status" aria-live="polite"
-         class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[100] opacity-0 translate-y-4 pointer-events-none px-4 py-2.5 rounded-full bg-wine-950/95 border border-champagne-400/60 text-ivory-50 text-xs font-medium shadow-2xl flex items-center gap-2 max-w-[90vw]">
-        <span class="w-2 h-2 rounded-full bg-champagne-400 shrink-0"></span>
+         class="fixed bottom-20 left-1/2 -translate-x-1/2 z-[100] opacity-0 translate-y-4 pointer-events-none px-4 py-2 rounded-full bg-velvet-950/95 border border-gilt-400/60 text-alabaster-50 text-xs font-medium shadow-2xl flex items-center gap-2 whitespace-nowrap">
+        <span class="w-1.5 h-1.5 rounded-full bg-gilt-400"></span>
         <span id="toast-text">Listo</span>
     </div>
 
-    <!-- Visor ampliado de la tarjeta oficial -->
-    <div id="card-modal" class="fixed inset-0 z-[90] hidden items-center justify-center p-4 bg-wine-950/92 backdrop-blur-md">
+    <!-- =============================================================== -->
+    <!-- TELÓN CINEMATOGRÁFICO DE ENTRADA (ACTIVA MÚSICA Y REVELA HERO)  -->
+    <!-- =============================================================== -->
+    <div id="cinema-curtain" class="fixed inset-0 z-[80] flex flex-col items-center justify-center px-6 text-center bg-velvet-950">
+        <!-- Fondo difuminado sutil de la foto -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-20 blur-xl scale-110"
+             style="background-image: url('hero-daniela.jpg');"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-velvet-950/90 via-velvet-950/75 to-velvet-950"></div>
+
+        <!-- Marco fino de revista -->
+        <div class="relative z-10 w-full max-w-[360px] py-12 px-7 rounded-3xl border border-gilt-400/40 bg-velvet-950/55 backdrop-blur-md shadow-2xl">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.38em] text-gilt-300/90">
+                Edición Especial · 2026
+            </p>
+
+            <!-- Monograma editorial -->
+            <div class="my-6 flex items-center justify-center">
+                <div class="w-20 h-20 rounded-full border border-gilt-400/65 flex items-center justify-center bg-velvet-900/70 shadow-inner">
+                    <span class="font-display text-2xl tracking-[0.18em] gilt-gradient pl-1">I·D</span>
+                </div>
+            </div>
+
+            <p class="font-editorial italic text-lg text-alabaster-100/90">
+                Mi Graduación
+            </p>
+            <h2 class="font-script text-5xl gilt-gradient leading-tight mt-1">
+                Isabel Daniela
+            </h2>
+            <p class="text-[10px] uppercase tracking-[0.3em] text-alabaster-200/70 mt-1">
+                Rodríguez Pantoja
+            </p>
+
+            <div class="w-12 h-px bg-gilt-400/50 mx-auto my-6"></div>
+
+            <button id="enter-gala-btn" type="button"
+                    class="w-full py-3.5 px-6 rounded-full bg-gradient-to-r from-gilt-500 via-gilt-300 to-gilt-400 text-velvet-950 font-bold text-xs uppercase tracking-[0.22em] shadow-xl hover:brightness-105 active:scale-[0.98] transition cursor-pointer flex items-center justify-center gap-2">
+                <span>Entrar a la Invitación</span>
+                <span aria-hidden="true">♪</span>
+            </button>
+
+            <p class="text-[11px] text-alabaster-200/60 mt-3">
+                Toca para abrir con música de fondo
+            </p>
+        </div>
+    </div>
+
+    <!-- =============================================================== -->
+    <!-- BOTÓN FLOTANTE DE MÚSICA (DISCO VINILO GIRATORIO)               -->
+    <!-- =============================================================== -->
+    <button id="music-fab" type="button" aria-label="Reproducir o pausar música"
+            class="vinyl-btn fixed bottom-5 right-5 z-50 w-13 h-13 p-1 rounded-full bg-velvet-950/90 border border-gilt-400/70 shadow-2xl backdrop-blur-md flex items-center justify-center cursor-pointer transition hover:scale-105 active:scale-95">
+        <div class="vinyl-spin w-11 h-11 rounded-full bg-gradient-to-tr from-velvet-950 via-velvet-800 to-velvet-700 border border-gilt-300/40 flex items-center justify-center relative">
+            <!-- Surcos del disco -->
+            <span class="absolute inset-1.5 rounded-full border border-gilt-300/20"></span>
+            <span class="w-4 h-4 rounded-full bg-gradient-to-br from-gilt-200 to-gilt-500 flex items-center justify-center text-[9px] text-velvet-950 font-bold">
+                ♪
+            </span>
+        </div>
+    </button>
+
+    <!-- Visor ampliado de la tarjeta gráfica -->
+    <div id="card-modal" class="fixed inset-0 z-[95] hidden items-center justify-center p-4 bg-black/90 backdrop-blur-md">
         <div class="relative max-w-md w-full flex flex-col items-center">
-            <button id="close-card-modal" type="button" aria-label="Cerrar tarjeta"
-                    class="self-end mb-2 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-ivory-50/15 hover:bg-ivory-50/25 border border-champagne-400/55 text-ivory-50 text-xs font-medium cursor-pointer transition">
+            <button id="close-card-modal" type="button"
+                    class="self-end mb-2.5 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-gilt-400/50 text-alabaster-50 text-xs font-medium cursor-pointer transition">
                 <span>Cerrar</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
                 </svg>
             </button>
             <img src="preview.jpg" alt="Tarjeta oficial de Graduación de Isabel Daniela Rodríguez Pantoja"
-                 class="w-full max-h-[82vh] object-contain rounded-2xl border border-champagne-400/60 shadow-2xl">
+                 class="w-full max-h-[82vh] object-contain rounded-2xl border border-gilt-400/50 shadow-2xl">
         </div>
     </div>
 
-    <!-- =================================================================== -->
-    <!-- PARTE 1: PORTADA ÚNICA — SOBRE DE GALA CON SOLAPA EN V Y SELLO CERA -->
-    <!-- =================================================================== -->
-    <div id="envelope-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-wine-950/95 backdrop-blur-md overflow-y-auto">
-        <div class="relative w-full max-w-[400px] my-auto rounded-[2rem] overflow-hidden shadow-2xl border border-champagne-400/55 bg-gradient-to-b from-ivory-50 via-ivory-100 to-wine-50">
+    <!-- =============================================================== -->
+    <!-- CONTENIDO EDITORIAL DE SCROLL CONTINUO (REVISTA DE GALA)        -->
+    <!-- =============================================================== -->
+    <div class="magazine-shell min-h-screen">
 
-            <!-- Solapa superior triangular borgoña -->
-            <div class="relative h-40 sm:h-44 w-full">
-                <div class="envelope-flap absolute inset-0 shadow-xl"></div>
-                <!-- Borde dorado de la solapa -->
-                <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 176" preserveAspectRatio="none" fill="none">
-                    <path d="M0 0 L200 172 L400 0" stroke="#d4af37" stroke-width="2.5" stroke-opacity="0.85"/>
-                </svg>
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 1: PORTADA HERO A PANTALLA COMPLETA CON FOTO        -->
+        <!-- =========================================================== -->
+        <section class="relative min-h-[94vh] flex flex-col justify-between overflow-hidden">
+            <!-- Foto vertical a sangre -->
+            <img src="hero-daniela.jpg" alt="Isabel Daniela Rodríguez Pantoja"
+                 class="absolute inset-0 w-full h-full object-cover object-top scale-[1.01]">
 
-                <!-- Encabezado dentro de la solapa -->
-                <div class="relative z-10 pt-5 text-center px-6">
-                    <p class="text-[9.5px] uppercase tracking-[0.32em] text-champagne-200/90 font-semibold">
-                        ✦ Invitación de Graduación ✦
-                    </p>
-                    <p class="font-script text-[2.4rem] text-champagne-200 leading-tight mt-0.5">
-                        Graduación 2026
-                    </p>
-                </div>
+            <!-- Viñeta superior e inferior cinematográfica -->
+            <div class="absolute inset-0 bg-gradient-to-b from-velvet-950/75 via-transparent to-velvet-950"></div>
+            <div class="absolute inset-x-0 bottom-0 h-[54%] bg-gradient-to-t from-velvet-950 via-velvet-950/88 to-transparent"></div>
 
-                <!-- Sello de Cera Interactivo en la punta de la solapa -->
-                <button id="open-seal-btn" type="button" aria-label="Abrir invitación tocando el sello"
-                        class="wax-seal seal-pulse absolute left-1/2 -bottom-9 -translate-x-1/2 z-20 w-20 h-20 rounded-full flex flex-col items-center justify-center cursor-pointer focus:outline-none">
-                    <svg class="w-6 h-6 mb-0.5" viewBox="0 0 64 64" fill="none">
-                        <path d="M32 12L6 24.5L32 37L58 24.5L32 12Z" fill="#f8ecc9" stroke="#d4af37" stroke-width="1.5" stroke-linejoin="round"/>
-                        <path d="M16 30.5V41C16 44.8 23 48.5 32 48.5C41 48.5 48 44.8 48 41V30.5L32 38L16 30.5Z" fill="#d4af37"/>
-                        <path d="M53 27V42" stroke="#f8ecc9" stroke-width="2.5" stroke-linecap="round"/>
-                        <circle cx="53" cy="44" r="3" fill="#f8ecc9"/>
-                    </svg>
-                    <span class="font-serif italic text-[11px] tracking-[0.2em] text-champagne-200 font-semibold leading-none">I · D</span>
-                </button>
+            <!-- Cabecera superior de revista -->
+            <div class="relative z-10 flex items-center justify-between px-6 pt-6">
+                <span class="font-display text-[10px] tracking-[0.32em] uppercase text-gilt-200/90">
+                    Graduación 2026
+                </span>
+                <span class="text-[10px] tracking-[0.26em] uppercase text-alabaster-100/80 border border-gilt-400/45 rounded-full px-3 py-0.5 bg-velvet-950/45 backdrop-blur-sm">
+                    Santa Cruz · BO
+                </span>
             </div>
 
-            <!-- Cuerpo del sobre -->
-            <div class="pt-14 pb-8 px-7 text-center relative">
-                <!-- Filigranas florales sutiles en esquinas inferiores -->
-                <svg class="pointer-events-none absolute bottom-2 left-2 w-16 h-16 text-wine-700/15" viewBox="0 0 80 80" fill="currentColor">
-                    <circle cx="24" cy="56" r="14"/><circle cx="38" cy="64" r="10"/><circle cx="14" cy="42" r="8"/>
-                </svg>
-                <svg class="pointer-events-none absolute bottom-2 right-2 w-16 h-16 text-wine-700/15 scale-x-[-1]" viewBox="0 0 80 80" fill="currentColor">
-                    <circle cx="24" cy="56" r="14"/><circle cx="38" cy="64" r="10"/><circle cx="14" cy="42" r="8"/>
-                </svg>
-
-                <p class="font-serif italic text-base sm:text-lg text-wine-800">
-                    Estás cordialmente invitado a celebrar con
+            <!-- Titular editorial inferior -->
+            <div class="relative z-10 px-6 pb-8 pt-24 text-center">
+                <p class="text-[10.5px] font-semibold uppercase tracking-[0.34em] text-gilt-300 mb-2">
+                    ✦ Estás cordialmente invitado ✦
                 </p>
 
-                <h1 class="font-script text-[2.95rem] sm:text-[3.35rem] text-wine-velvet leading-[1.08] mt-1">
+                <h1 class="font-script text-[3.5rem] sm:text-[4rem] gilt-gradient leading-[1.02] drop-shadow">
                     Isabel Daniela
                 </h1>
-                <p class="font-serif uppercase tracking-[0.24em] text-xs font-semibold text-champagne-700 mt-0.5">
+                <p class="font-display text-sm sm:text-base tracking-[0.28em] uppercase text-alabaster-100/95 mt-1">
                     Rodríguez Pantoja
                 </p>
 
-                <!-- Línea ornamental con fecha -->
-                <div class="my-5 flex items-center justify-center gap-2.5">
-                    <span class="h-px flex-1 bg-gradient-to-r from-transparent to-champagne-400/70"></span>
-                    <span class="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-wine-800">20 · Dic · 2026</span>
-                    <span class="h-px flex-1 bg-gradient-to-l from-transparent to-champagne-400/70"></span>
+                <!-- Línea de fecha editorial -->
+                <div class="mt-5 inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-gilt-400/40 bg-velvet-900/60 backdrop-blur-sm">
+                    <span class="text-[11px] font-semibold tracking-[0.2em] uppercase text-gilt-200">Sáb · 20 Dic 2026</span>
+                    <span class="w-1 h-1 rounded-full bg-gilt-400"></span>
+                    <span class="text-[11px] font-semibold tracking-[0.16em] text-alabaster-100">18:00 hrs.</span>
                 </div>
 
-                <!-- Botón principal -->
-                <button id="open-invitation-btn" type="button"
-                        class="btn-champagne w-full py-3.5 px-6 rounded-full text-wine-950 font-semibold text-xs tracking-[0.2em] uppercase flex items-center justify-center gap-2 cursor-pointer">
-                    <span>Abrir Invitación</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+                <!-- Indicador de scroll -->
+                <a href="#dedicatoria" class="scroll-cue mt-7 inline-flex flex-col items-center gap-1 text-[10px] uppercase tracking-[0.28em] text-gilt-300/85 hover:text-gilt-200 transition">
+                    <span>Desliza</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/>
                     </svg>
-                </button>
-                <p class="text-[11px] text-wine-700/80 mt-2.5">
-                    Toca el sello o el botón para abrir con música ♪
+                </a>
+            </div>
+        </section>
+
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 2: DEDICATORIA EDITORIAL (TERCIOPELO OSCURO)        -->
+        <!-- =========================================================== -->
+        <section id="dedicatoria" class="reveal-section px-7 py-12 bg-velvet-950 relative">
+            <div class="border-l-2 border-gilt-400/75 pl-5 py-1 relative">
+                <span class="font-editorial text-6xl text-gilt-400/25 absolute -top-6 right-1 select-none leading-none">“</span>
+                <p class="text-[10px] font-semibold uppercase tracking-[0.32em] text-gilt-300 mb-3">
+                    Un Logro Para Compartir
+                </p>
+                <p class="font-editorial italic text-[22px] sm:text-[24px] leading-[1.45] text-alabaster-50">
+                    Será un honor contar con tu presencia en este momento tan especial, donde culmino una etapa importante de mi vida.
+                </p>
+                <p class="mt-4 text-xs uppercase tracking-[0.24em] text-gilt-300/80 font-medium">
+                    — Isabel Daniela
                 </p>
             </div>
-        </div>
+        </section>
+
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 3: FECHA Y CUENTA REGRESIVA (BANDA MARFIL CONTRASTE)-->
+        <!-- =========================================================== -->
+        <section class="reveal-section bg-alabaster-100 text-velvet-900 px-6 py-12 relative">
+            <!-- Borde superior e inferior dorado -->
+            <div class="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-gilt-400 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-gilt-400 to-transparent"></div>
+
+            <div class="text-center">
+                <p class="text-[10px] font-bold uppercase tracking-[0.34em] text-gilt-600">
+                    Reserva la Fecha
+                </p>
+
+                <!-- Bloque tipográfico editorial de fecha -->
+                <div class="mt-4 flex items-center justify-center gap-4">
+                    <span class="font-display text-xs sm:text-sm tracking-[0.24em] uppercase text-velvet-800 border-y border-velvet-800/25 py-1.5 px-2">
+                        Sábado
+                    </span>
+                    <span class="font-editorial font-bold text-6xl sm:text-7xl text-velvet-800 leading-none">
+                        20
+                    </span>
+                    <span class="font-display text-xs sm:text-sm tracking-[0.24em] uppercase text-velvet-800 border-y border-velvet-800/25 py-1.5 px-2">
+                        Dic · 2026
+                    </span>
+                </div>
+
+                <p class="mt-3 font-editorial italic text-lg text-velvet-700 font-semibold">
+                    Recepción desde las 18:00 hrs.
+                </p>
+
+                <!-- Separador minimalista -->
+                <div class="w-16 h-px bg-gilt-500/50 mx-auto my-7"></div>
+
+                <!-- Cuenta regresiva estilo reloj editorial limpio -->
+                <p class="text-[9.5px] font-bold uppercase tracking-[0.3em] text-velvet-700/75 mb-4">
+                    Cuenta Regresiva
+                </p>
+
+                <div class="flex items-center justify-center gap-2 sm:gap-3.5">
+                    <div class="min-w-[60px]">
+                        <div id="cd-days" class="font-display text-3xl sm:text-4xl font-bold text-velvet-900 leading-none">00</div>
+                        <div class="text-[9px] uppercase tracking-[0.22em] text-gilt-600 font-bold mt-1.5">Días</div>
+                    </div>
+                    <span class="font-editorial text-2xl text-gilt-500 -mt-4">:</span>
+                    <div class="min-w-[60px]">
+                        <div id="cd-hours" class="font-display text-3xl sm:text-4xl font-bold text-velvet-900 leading-none">00</div>
+                        <div class="text-[9px] uppercase tracking-[0.22em] text-gilt-600 font-bold mt-1.5">Horas</div>
+                    </div>
+                    <span class="font-editorial text-2xl text-gilt-500 -mt-4">:</span>
+                    <div class="min-w-[60px]">
+                        <div id="cd-minutes" class="font-display text-3xl sm:text-4xl font-bold text-velvet-900 leading-none">00</div>
+                        <div class="text-[9px] uppercase tracking-[0.22em] text-gilt-600 font-bold mt-1.5">Min</div>
+                    </div>
+                    <span class="font-editorial text-2xl text-gilt-500 -mt-4">:</span>
+                    <div class="min-w-[60px]">
+                        <div id="cd-seconds" class="font-display text-3xl sm:text-4xl font-bold text-velvet-900 leading-none">00</div>
+                        <div class="text-[9px] uppercase tracking-[0.22em] text-gilt-600 font-bold mt-1.5">Seg</div>
+                    </div>
+                </div>
+
+                <p id="countdown-status" class="hidden mt-4 font-editorial italic text-lg font-semibold text-velvet-700">
+                    ¡Hoy celebramos este gran logro!
+                </p>
+            </div>
+        </section>
+
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 4: EL LUGAR, DETALLES Y CÓDIGO QR (VELVET GALA)     -->
+        <!-- =========================================================== -->
+        <section class="reveal-section px-6 py-12 bg-gradient-to-b from-velvet-950 via-velvet-900 to-velvet-950">
+            <div class="text-center mb-7">
+                <p class="text-[10px] font-semibold uppercase tracking-[0.34em] text-gilt-300">
+                    ✦ Coordenadas de la Noche ✦
+                </p>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-alabaster-50 mt-1.5">
+                    Salón Los Jardines
+                </h2>
+                <p class="text-xs uppercase tracking-[0.24em] text-alabaster-200/75 mt-1">
+                    Santa Cruz, Bolivia
+                </p>
+            </div>
+
+            <!-- Tarjetas Bento de detalles -->
+            <div class="grid grid-cols-2 gap-3 mb-6">
+                <div class="rounded-2xl border border-gilt-400/25 bg-velvet-950/65 p-4 text-center">
+                    <svg class="w-5 h-5 text-gilt-300 mx-auto mb-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <p class="text-[9.5px] uppercase tracking-[0.22em] text-gilt-300/80 font-semibold">Horario</p>
+                    <p class="font-editorial text-lg font-semibold text-alabaster-50 mt-0.5">18:00 hrs.</p>
+                </div>
+
+                <div class="rounded-2xl border border-gilt-400/25 bg-velvet-950/65 p-4 text-center">
+                    <svg class="w-5 h-5 text-gilt-300 mx-auto mb-2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/>
+                    </svg>
+                    <p class="text-[9.5px] uppercase tracking-[0.22em] text-gilt-300/80 font-semibold">Vestimenta</p>
+                    <p class="font-editorial text-lg font-semibold text-alabaster-50 mt-0.5">Formal / Gala</p>
+                </div>
+            </div>
+
+            <!-- Panel de Ubicación + QR -->
+            <div class="rounded-3xl border border-gilt-400/35 bg-velvet-950/75 p-5 text-center shadow-xl">
+                <div class="inline-block p-2.5 rounded-2xl bg-white shadow-lg">
+                    <div id="location-qrcode" class="w-[146px] h-[146px] flex items-center justify-center"></div>
+                </div>
+
+                <p class="text-[11px] text-alabaster-200/80 mt-3">
+                    Escanea el código QR para abrir la ubicación en tu teléfono
+                </p>
+
+                <div class="mt-4 space-y-2.5">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Los+Jardines+Santa+Cruz+Bolivia"
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-gilt-500 via-gilt-300 to-gilt-400 text-velvet-950 font-bold text-xs uppercase tracking-[0.18em] flex items-center justify-center gap-2 shadow-lg hover:brightness-105 transition">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                        </svg>
+                        <span>Abrir en Google Maps</span>
+                    </a>
+
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n+2026+-+Isabel+Daniela+Rodr%C3%ADguez+Pantoja&dates=20261220T220000Z/20261221T030000Z&details=Ser%C3%A1+un+honor+contar+con+tu+presencia+en+la+graduaci%C3%B3n+de+Isabel+Daniela+Rodr%C3%ADguez+Pantoja.+%C2%A1Te+espero!&location=Sal%C3%B3n+Los+Jardines%2C+Santa+Cruz%2C+Bolivia"
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3 px-4 rounded-xl border border-gilt-400/45 bg-velvet-900/50 hover:bg-velvet-800/70 text-gilt-200 font-semibold text-xs uppercase tracking-[0.18em] flex items-center justify-center gap-2 transition">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                        </svg>
+                        <span>Agendar en Google Calendar</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 5: TARJETA OFICIAL DE RECUERDO (GALERÍA MARFIL)     -->
+        <!-- =========================================================== -->
+        <section class="reveal-section bg-alabaster-100 text-velvet-900 px-6 py-12 text-center relative">
+            <div class="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-gilt-400 to-transparent"></div>
+
+            <p class="text-[10px] font-bold uppercase tracking-[0.32em] text-gilt-600 mb-2">
+                Recuerdo Oficial
+            </p>
+            <h2 class="font-editorial text-3xl font-semibold text-velvet-900 mb-5">
+                Tarjeta de Invitación
+            </h2>
+
+            <button id="open-card-modal-btn" type="button"
+                    class="group relative inline-block w-52 sm:w-56 p-2 bg-white rounded-2xl shadow-xl border border-gilt-400/50 hover:scale-[1.02] transition-transform duration-300 cursor-pointer">
+                <img src="preview.jpg" alt="Tarjeta de graduación de Isabel Daniela Rodríguez Pantoja"
+                     class="w-full h-auto rounded-xl">
+                <span class="mt-2 block text-[10px] font-bold uppercase tracking-[0.2em] text-velvet-700 group-hover:text-gilt-600 transition">
+                    Toca para ver en grande
+                </span>
+            </button>
+
+            <div class="mt-5">
+                <a href="preview.jpg" download="Invitacion-Graduacion-Isabel-Daniela.jpg"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-velvet-900 hover:bg-velvet-800 text-gilt-200 text-xs font-semibold uppercase tracking-[0.18em] shadow-md transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/>
+                    </svg>
+                    <span>Descargar Tarjeta</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- =========================================================== -->
+        <!-- SECCIÓN 6: CIERRE EDITORIAL "¡TE ESPERO!"                   -->
+        <!-- =========================================================== -->
+        <footer class="reveal-section px-7 pt-14 pb-20 bg-velvet-950 text-center relative overflow-hidden">
+            <div class="pointer-events-none absolute -bottom-16 left-1/2 -translate-x-1/2 w-72 h-44 rounded-full bg-velvet-600/25 blur-3xl"></div>
+
+            <div class="relative z-10">
+                <div class="flex items-center justify-center gap-3 mb-5">
+                    <span class="h-px w-12 bg-gradient-to-r from-transparent to-gilt-400"></span>
+                    <span class="text-gilt-300 text-xs">✦</span>
+                    <span class="h-px w-12 bg-gradient-to-l from-transparent to-gilt-400"></span>
+                </div>
+
+                <p class="font-editorial italic text-xl sm:text-2xl text-alabaster-100/95 leading-snug max-w-xs mx-auto">
+                    Tu presencia hará aún más especial este gran logro.
+                </p>
+
+                <p class="font-script text-6xl gilt-gradient leading-tight mt-3">
+                    ¡Te espero!
+                </p>
+
+                <p class="font-display text-[10px] tracking-[0.3em] uppercase text-alabaster-200/60 mt-6">
+                    Isabel Daniela Rodríguez Pantoja · 2026
+                </p>
+            </div>
+        </footer>
+
     </div>
 
-    <!-- =================================================================== -->
-    <!-- CONTENEDOR PRINCIPAL                                                -->
-    <!-- =================================================================== -->
-    <main class="relative z-10 w-full max-w-[460px] mx-auto px-3 sm:px-4 py-4 sm:py-7 my-auto">
-
-        <article class="paper-sheet rounded-[2rem] p-3 sm:p-3.5 relative overflow-hidden">
-
-            <!-- Esquinas ornamentales doradas SVG -->
-            <svg class="pointer-events-none absolute top-3 left-3 w-8 h-8 text-champagne-500/70" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M2 34V6C2 3.8 3.8 2 6 2H34"/><path d="M7 28V10C7 8.3 8.3 7 10 7H28" stroke-opacity="0.5"/>
-            </svg>
-            <svg class="pointer-events-none absolute top-3 right-3 w-8 h-8 text-champagne-500/70 scale-x-[-1]" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M2 34V6C2 3.8 3.8 2 6 2H34"/><path d="M7 28V10C7 8.3 8.3 7 10 7H28" stroke-opacity="0.5"/>
-            </svg>
-            <svg class="pointer-events-none absolute bottom-3 left-3 w-8 h-8 text-champagne-500/70 scale-y-[-1]" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M2 34V6C2 3.8 3.8 2 6 2H34"/><path d="M7 28V10C7 8.3 8.3 7 10 7H28" stroke-opacity="0.5"/>
-            </svg>
-            <svg class="pointer-events-none absolute bottom-3 right-3 w-8 h-8 text-champagne-500/70 scale-[-1]" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="M2 34V6C2 3.8 3.8 2 6 2H34"/><path d="M7 28V10C7 8.3 8.3 7 10 7H28" stroke-opacity="0.5"/>
-            </svg>
-
-            <div class="rounded-[1.5rem] border border-champagne-500/35 px-4 sm:px-5 pt-3.5 pb-5 relative">
-
-                <!-- Barra superior flotante -->
-                <div class="flex items-center justify-between mb-3">
-                    <button id="show-cover-btn" type="button"
-                            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10.5px] font-semibold text-wine-900 bg-wine-100/80 hover:bg-wine-100 border border-champagne-500/35 transition cursor-pointer">
-                        <svg class="w-3.5 h-3.5 text-champagne-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/>
-                        </svg>
-                        <span>Sobre</span>
-                    </button>
-
-                    <span class="text-[10px] font-bold uppercase tracking-[0.28em] text-champagne-700">
-                        ✦ Promo 2026 ✦
-                    </span>
-
-                    <button id="music-toggle-btn" type="button" aria-label="Reproducir o pausar música"
-                            class="music-btn inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10.5px] font-semibold text-wine-900 bg-wine-100/80 hover:bg-wine-100 border border-champagne-500/35 transition cursor-pointer">
-                        <span class="music-bars" aria-hidden="true">
-                            <span></span><span></span><span></span>
-                        </span>
-                        <span id="music-btn-label">Música</span>
-                    </button>
-                </div>
-
-                <!-- =========================================================== -->
-                <!-- PARTE 2: ENCABEZADO ÚNICO — ARCO EDITORIAL + MONOGRAMA      -->
-                <!-- =========================================================== -->
-                <header class="text-center pb-3">
-                    <div class="relative inline-block mb-3">
-                        <!-- Destellos laterales -->
-                        <span class="pointer-events-none absolute -left-6 top-6 text-champagne-400 text-sm">✦</span>
-                        <span class="pointer-events-none absolute -right-6 top-12 text-champagne-400 text-xs">✦</span>
-
-                        <input id="photo-upload-input" type="file" accept="image/*" class="hidden" aria-label="Cambiar foto de Isabel Daniela">
-
-                        <button id="photo-frame-btn" type="button" title="Toca para cambiar la foto"
-                                class="arch-frame w-[112px] h-[136px] sm:w-[124px] sm:h-[150px] block cursor-pointer focus:outline-none transition-transform active:scale-95">
-                            <div class="arch-frame-inner w-full h-full bg-ivory-200">
-                                <img id="graduate-photo-img" src="foto-daniela.jpg" alt="Isabel Daniela Rodríguez Pantoja"
-                                     class="w-full h-full object-cover object-top">
-                            </div>
-                        </button>
-
-                        <!-- Insignia flotante en la base del arco -->
-                        <div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full bg-wine-900 border border-champagne-400/80 text-champagne-200 text-[9px] font-bold tracking-[0.24em] uppercase shadow-md whitespace-nowrap">
-                            Mi Graduación
-                        </div>
-
-                        <!-- Botón discreto de cámara -->
-                        <button id="photo-camera-btn" type="button" aria-label="Cambiar foto"
-                                class="absolute -right-2 bottom-2 w-7 h-7 rounded-full bg-ivory-50 hover:bg-ivory-100 text-wine-900 border border-champagne-500 shadow-md flex items-center justify-center cursor-pointer transition-transform active:scale-90">
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <h1 class="font-script text-[2.55rem] sm:text-[2.95rem] text-wine-velvet leading-[1.06] mt-2">
-                        Isabel Daniela
-                    </h1>
-                    <p class="font-serif italic font-semibold text-base sm:text-lg text-champagne-700 tracking-wide -mt-0.5">
-                        Rodríguez Pantoja
-                    </p>
-                </header>
-
-                <!-- =========================================================== -->
-                <!-- PARTE 3: NAVEGACIÓN EDITORIAL CON MEDALLONES E ICONOS       -->
-                <!-- =========================================================== -->
-                <nav role="tablist" aria-label="Secciones de la invitación"
-                     class="grid grid-cols-3 border-y border-champagne-500/35 py-1.5 mb-4">
-                    <button type="button" role="tab" aria-selected="true" aria-controls="panel-invitacion" data-tab="invitacion"
-                            class="nav-tab active py-1.5 flex flex-col items-center gap-1 text-[10.5px] font-semibold tracking-wider uppercase text-wine-700/75 cursor-pointer">
-                        <span class="tab-icon-wrap w-7 h-7 rounded-full border border-champagne-500/40 bg-ivory-100 flex items-center justify-center transition">
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"/>
-                            </svg>
-                        </span>
-                        <span>Invitación</span>
-                    </button>
-
-                    <button type="button" role="tab" aria-selected="false" aria-controls="panel-ubicacion" data-tab="ubicacion"
-                            class="nav-tab py-1.5 flex flex-col items-center gap-1 text-[10.5px] font-semibold tracking-wider uppercase text-wine-700/75 cursor-pointer">
-                        <span class="tab-icon-wrap w-7 h-7 rounded-full border border-champagne-500/40 bg-ivory-100 flex items-center justify-center transition">
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
-                            </svg>
-                        </span>
-                        <span>Ubicación</span>
-                    </button>
-
-                    <button type="button" role="tab" aria-selected="false" aria-controls="panel-tarjeta" data-tab="tarjeta"
-                            class="nav-tab py-1.5 flex flex-col items-center gap-1 text-[10.5px] font-semibold tracking-wider uppercase text-wine-700/75 cursor-pointer">
-                        <span class="tab-icon-wrap w-7 h-7 rounded-full border border-champagne-500/40 bg-ivory-100 flex items-center justify-center transition">
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z"/>
-                            </svg>
-                        </span>
-                        <span>Tarjeta</span>
-                    </button>
-                </nav>
-
-                <!-- =========================================================== -->
-                <!-- CONTENIDO DE LAS 3 PLANTILLAS DISTINTAS                     -->
-                <!-- =========================================================== -->
-                <div class="min-h-[355px]">
-
-                    <!-- PLANTILLA PESTAÑA 1: DEDICATORIA TERCIOPELO + CALENDARIO EDITORIAL + MEDALLONES -->
-                    <section id="panel-invitacion" role="tabpanel" class="tab-panel active space-y-4">
-                        <!-- Bloque dedicatoria borgoña terciopelo -->
-                        <div class="rounded-2xl bg-gradient-to-br from-wine-900 via-wine-800 to-wine-950 p-4 text-center border border-champagne-400/55 shadow-lg relative overflow-hidden">
-                            <div class="pointer-events-none absolute -top-8 -right-8 w-24 h-24 rounded-full bg-champagne-400/15 blur-xl"></div>
-                            <p class="text-[9.5px] uppercase tracking-[0.28em] text-champagne-300 font-semibold mb-1.5">
-                                ✦ Estás Cordialmente Invitado ✦
-                            </p>
-                            <p class="font-serif italic text-[15.5px] sm:text-base text-ivory-50/95 leading-relaxed">
-                                “Será un honor contar con tu presencia en este momento tan especial, donde culmino una etapa importante de mi vida.”
-                            </p>
-                        </div>
-
-                        <!-- Hoja de Calendario Editorial Horizontal -->
-                        <div class="rounded-2xl bg-ivory-50 border border-champagne-500/40 px-3 py-3.5 shadow-sm">
-                            <p class="text-center text-[9.5px] uppercase tracking-[0.26em] text-champagne-700 font-bold mb-2.5">
-                                Diciembre · 2026
-                            </p>
-                            <div class="grid grid-cols-3 items-center text-center">
-                                <div class="border-r border-champagne-500/35 pr-2">
-                                    <p class="text-[9px] uppercase tracking-[0.18em] text-wine-700/75 font-semibold">Día</p>
-                                    <p class="font-serif font-bold text-base sm:text-lg text-wine-900 mt-0.5">Sábado</p>
-                                </div>
-
-                                <div class="px-2">
-                                    <span class="font-serif font-bold text-4xl sm:text-[2.6rem] text-gold-foil leading-none block">20</span>
-                                </div>
-
-                                <div class="border-l border-champagne-500/35 pl-2">
-                                    <p class="text-[9px] uppercase tracking-[0.18em] text-wine-700/75 font-semibold">Hora</p>
-                                    <p class="font-serif font-bold text-base sm:text-lg text-wine-900 mt-0.5">18:00 hrs.</p>
-                                </div>
-                            </div>
-                            <div class="mt-2.5 pt-2.5 border-t border-champagne-500/25 text-center">
-                                <p class="text-[11px] font-semibold text-wine-900">
-                                    Salón Los Jardines <span class="font-normal text-wine-700">· Santa Cruz, Bolivia</span>
-                                </p>
-                            </div>
-                        </div>
-
-                        <!-- Cuenta regresiva en medallones circulares -->
-                        <div class="pt-0.5 text-center">
-                            <p class="text-[9.5px] uppercase tracking-[0.26em] text-wine-800/80 font-bold mb-2.5">
-                                Faltan para el gran día
-                            </p>
-                            <div class="grid grid-cols-4 gap-2">
-                                <div class="flex flex-col items-center">
-                                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-50 border-2 border-champagne-400/70 shadow-sm flex flex-col items-center justify-center">
-                                        <span id="cd-days" class="font-serif text-xl sm:text-2xl font-bold text-wine-900 leading-none">00</span>
-                                        <span class="text-[8px] uppercase tracking-widest text-champagne-700 font-bold mt-0.5">Días</span>
-                                    </div>
-                                </div>
-                                <div class="flex flex-col items-center">
-                                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-50 border-2 border-champagne-400/70 shadow-sm flex flex-col items-center justify-center">
-                                        <span id="cd-hours" class="font-serif text-xl sm:text-2xl font-bold text-wine-900 leading-none">00</span>
-                                        <span class="text-[8px] uppercase tracking-widest text-champagne-700 font-bold mt-0.5">Horas</span>
-                                    </div>
-                                </div>
-                                <div class="flex flex-col items-center">
-                                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-50 border-2 border-champagne-400/70 shadow-sm flex flex-col items-center justify-center">
-                                        <span id="cd-minutes" class="font-serif text-xl sm:text-2xl font-bold text-wine-900 leading-none">00</span>
-                                        <span class="text-[8px] uppercase tracking-widest text-champagne-700 font-bold mt-0.5">Min</span>
-                                    </div>
-                                </div>
-                                <div class="flex flex-col items-center">
-                                    <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-ivory-50 border-2 border-champagne-400/70 shadow-sm flex flex-col items-center justify-center">
-                                        <span id="cd-seconds" class="font-serif text-xl sm:text-2xl font-bold text-wine-900 leading-none">00</span>
-                                        <span class="text-[8px] uppercase tracking-widest text-champagne-700 font-bold mt-0.5">Seg</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <p id="countdown-status" class="hidden mt-2 font-serif italic text-base font-semibold text-wine-800">
-                                ¡Hoy celebramos este gran logro!
-                            </p>
-                        </div>
-                    </section>
-
-                    <!-- PLANTILLA PESTAÑA 2: PASE / TICKET PERFORADO DE UBICACIÓN Y QR -->
-                    <section id="panel-ubicacion" role="tabpanel" class="tab-panel space-y-3.5">
-                        <div class="vip-ticket rounded-2xl overflow-visible">
-                            <!-- Parte superior del pase -->
-                            <div class="p-4 text-center">
-                                <div class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-wine-900 text-champagne-300 shadow mb-2">
-                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
-                                    </svg>
-                                </div>
-                                <p class="text-[9.5px] uppercase tracking-[0.26em] text-champagne-700 font-bold">
-                                    Recepción de Gala
-                                </p>
-                                <h2 class="font-serif font-bold text-xl sm:text-2xl text-wine-900 mt-0.5">
-                                    Salón Los Jardines
-                                </h2>
-                                <p class="text-xs font-medium text-wine-700">
-                                    Santa Cruz, Bolivia · Sábado 20 de Dic · 18:00 hrs.
-                                </p>
-                            </div>
-
-                            <!-- Línea perforada con muescas -->
-                            <div class="relative py-1">
-                                <div class="border-t-2 border-dashed border-champagne-500/45 mx-4"></div>
-                                <span class="ticket-notch-l" aria-hidden="true"></span>
-                                <span class="ticket-notch-r" aria-hidden="true"></span>
-                            </div>
-
-                            <!-- Parte inferior del pase: QR + Acciones -->
-                            <div class="p-4 text-center">
-                                <div class="inline-block p-2 rounded-2xl bg-white border-2 border-champagne-400/70 shadow-sm">
-                                    <div id="location-qrcode" class="w-[148px] h-[148px] flex items-center justify-center"></div>
-                                </div>
-                                <p class="mt-2 text-[10.5px] font-medium text-wine-800">
-                                    Escanea el código QR para abrir la ruta en tu celular
-                                </p>
-
-                                <div class="mt-3.5 grid grid-cols-1 sm:grid-cols-2 gap-2">
-                                    <a href="https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Los+Jardines+Santa+Cruz+Bolivia"
-                                       target="_blank" rel="noopener noreferrer"
-                                       class="btn-wine py-2.5 px-3.5 rounded-xl text-ivory-50 text-[11px] font-semibold flex items-center justify-center gap-1.5">
-                                        <svg class="w-4 h-4 text-champagne-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
-                                        </svg>
-                                        <span>Google Maps</span>
-                                    </a>
-
-                                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n+2026+-+Isabel+Daniela+Rodr%C3%ADguez+Pantoja&dates=20261220T220000Z/20261221T030000Z&details=Ser%C3%A1+un+honor+contar+con+tu+presencia+en+la+graduaci%C3%B3n+de+Isabel+Daniela+Rodr%C3%ADguez+Pantoja.+%C2%A1Te+espero!&location=Sal%C3%B3n+Los+Jardines%2C+Santa+Cruz%2C+Bolivia"
-                                       target="_blank" rel="noopener noreferrer"
-                                       class="py-2.5 px-3.5 rounded-xl bg-ivory-200/90 hover:bg-ivory-300/75 border border-champagne-500/50 text-wine-900 text-[11px] font-semibold flex items-center justify-center gap-1.5 transition">
-                                        <svg class="w-4 h-4 text-champagne-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
-                                        </svg>
-                                        <span>Agendar Fecha</span>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!-- PLANTILLA PESTAÑA 3: POSTAL POLAROID + NOTAS DE GALA + FIRMA -->
-                    <section id="panel-tarjeta" role="tabpanel" class="tab-panel space-y-3.5">
-                        <!-- Postal interactiva -->
-                        <div class="rounded-2xl bg-ivory-50 border border-champagne-500/40 p-4 shadow-sm flex items-center gap-4">
-                            <button id="open-card-modal-btn" type="button"
-                                    class="shrink-0 w-24 sm:w-28 bg-white p-1.5 pb-3 rounded-lg shadow-md border border-champagne-400/50 -rotate-2 hover:rotate-0 transition-transform duration-300 cursor-pointer">
-                                <img src="preview.jpg" alt="Tarjeta oficial de graduación" class="w-full h-auto rounded-sm">
-                            </button>
-
-                            <div class="text-left space-y-2">
-                                <p class="text-[9.5px] uppercase tracking-[0.22em] text-champagne-700 font-bold">
-                                    ✦ Tarjeta de Recuerdo
-                                </p>
-                                <p class="font-serif text-[15px] leading-snug text-wine-900 font-semibold">
-                                    Guarda o comparte la invitación oficial de Isabel Daniela.
-                                </p>
-                                <div class="flex flex-wrap gap-1.5 pt-0.5">
-                                    <button id="open-card-text-btn" type="button"
-                                            class="px-3 py-1.5 rounded-lg bg-wine-900 hover:bg-wine-800 text-ivory-50 text-[10.5px] font-semibold transition cursor-pointer">
-                                        Ver grande
-                                    </button>
-                                    <a href="preview.jpg" download="Invitacion-Graduacion-Isabel-Daniela.jpg"
-                                       class="px-3 py-1.5 rounded-lg bg-ivory-200 hover:bg-ivory-300/80 border border-champagne-500/45 text-wine-900 text-[10.5px] font-semibold transition">
-                                        Descargar
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Notas de gala en 2 cápsulas -->
-                        <div class="grid grid-cols-2 gap-2.5 text-center">
-                            <div class="rounded-2xl bg-wine-50 border border-wine-100 p-3">
-                                <p class="text-[9px] uppercase tracking-[0.2em] text-champagne-700 font-bold">Vestimenta</p>
-                                <p class="font-serif font-bold text-base text-wine-900 mt-0.5">Formal / Elegante</p>
-                            </div>
-                            <div class="rounded-2xl bg-wine-50 border border-wine-100 p-3">
-                                <p class="text-[9px] uppercase tracking-[0.2em] text-champagne-700 font-bold">Puntualidad</p>
-                                <p class="font-serif font-bold text-base text-wine-900 mt-0.5">18:00 hrs.</p>
-                            </div>
-                        </div>
-
-                        <!-- Banda final de cierre -->
-                        <div class="rounded-2xl bg-gradient-to-r from-wine-950 via-wine-900 to-wine-950 p-4 text-center border border-champagne-400/55 shadow-md">
-                            <p class="font-serif italic text-[15px] text-ivory-100/95 leading-snug">
-                                Tu presencia hará aún más especial este gran logro.
-                            </p>
-                            <p class="font-script text-4xl text-gold-foil leading-tight mt-1">
-                                ¡Te espero!
-                            </p>
-                            <p class="text-[9.5px] uppercase tracking-[0.24em] text-champagne-300/90 font-semibold mt-1">
-                                Santa Cruz · Diciembre 2026
-                            </p>
-                        </div>
-                    </section>
-
-                </div>
-
-            </div>
-        </article>
-    </main>
-
-    <!-- =================================================================== -->
-    <!-- JAVASCRIPT                                                          -->
-    <!-- =================================================================== -->
+    <!-- =============================================================== -->
+    <!-- JAVASCRIPT: TELÓN, SCROLL REVEAL, PROGRESO, QR, CONTADOR, AUDIO -->
+    <!-- =============================================================== -->
     <script>
         (function () {
             'use strict';
@@ -749,228 +546,73 @@
             const toastText = document.getElementById('toast-text');
             let toastTimer = null;
 
-            function showToast(message) {
-                toastText.textContent = message;
+            function showToast(msg) {
+                toastText.textContent = msg;
                 toastBox.classList.remove('opacity-0', 'translate-y-4');
                 toastBox.classList.add('opacity-100', 'translate-y-0');
                 clearTimeout(toastTimer);
                 toastTimer = setTimeout(() => {
                     toastBox.classList.remove('opacity-100', 'translate-y-0');
                     toastBox.classList.add('opacity-0', 'translate-y-4');
-                }, 2800);
+                }, 2600);
             }
 
-            /* 2. PARTÍCULAS DORADAS Y BORGOÑA */
-            const canvas = document.getElementById('gold-particles');
-            const ctx = canvas.getContext('2d');
-            let ambientParticles = [];
-            let burstParticles = [];
-
-            function resizeCanvas() {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-            }
-
-            function initAmbientParticles() {
-                ambientParticles = [];
-                const count = Math.min(34, Math.max(16, Math.floor(window.innerWidth / 28)));
-                for (let i = 0; i < count; i++) {
-                    ambientParticles.push({
-                        x: Math.random() * canvas.width,
-                        y: Math.random() * canvas.height,
-                        r: Math.random() * 2 + 0.7,
-                        vx: (Math.random() - 0.5) * 0.22,
-                        vy: -(Math.random() * 0.38 + 0.12),
-                        alpha: Math.random() * 0.55 + 0.18,
-                        twinkle: Math.random() * Math.PI * 2,
-                        twinkleSpeed: Math.random() * 0.03 + 0.01
-                    });
-                }
-            }
-
-            function triggerGoldBurst() {
-                const originX = canvas.width / 2;
-                const originY = canvas.height / 2;
-                const palette = ['#f8ecc9', '#d4af37', '#be953d', '#ffffff', '#8f1d3b'];
-                for (let i = 0; i < 80; i++) {
-                    const angle = Math.random() * Math.PI * 2;
-                    const speed = Math.random() * 6.8 + 2;
-                    burstParticles.push({
-                        x: originX,
-                        y: originY,
-                        vx: Math.cos(angle) * speed,
-                        vy: Math.sin(angle) * speed - 1.8,
-                        size: Math.random() * 4.5 + 2,
-                        color: palette[Math.floor(Math.random() * palette.length)],
-                        alpha: 1,
-                        decay: Math.random() * 0.015 + 0.009,
-                        gravity: 0.085,
-                        rotation: Math.random() * Math.PI * 2,
-                        rotSpeed: (Math.random() - 0.5) * 0.16
-                    });
-                }
-            }
-
-            function animateParticles() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-                for (let i = 0; i < ambientParticles.length; i++) {
-                    const p = ambientParticles[i];
-                    p.x += p.vx;
-                    p.y += p.vy;
-                    p.twinkle += p.twinkleSpeed;
-                    if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
-                    if (p.x < -10) p.x = canvas.width + 10;
-                    if (p.x > canvas.width + 10) p.x = -10;
-
-                    const alpha = p.alpha * (0.55 + 0.45 * Math.sin(p.twinkle));
-                    ctx.beginPath();
-                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                    ctx.fillStyle = `rgba(212, 175, 55, ${alpha.toFixed(3)})`;
-                    ctx.fill();
-                }
-
-                for (let i = burstParticles.length - 1; i >= 0; i--) {
-                    const b = burstParticles[i];
-                    b.x += b.vx;
-                    b.y += b.vy;
-                    b.vy += b.gravity;
-                    b.vx *= 0.985;
-                    b.alpha -= b.decay;
-                    b.rotation += b.rotSpeed;
-                    if (b.alpha <= 0) { burstParticles.splice(i, 1); continue; }
-
-                    ctx.save();
-                    ctx.translate(b.x, b.y);
-                    ctx.rotate(b.rotation);
-                    ctx.globalAlpha = Math.max(0, b.alpha);
-                    ctx.fillStyle = b.color;
-                    ctx.fillRect(-b.size / 2, -b.size / 2, b.size, b.size * 0.65);
-                    ctx.restore();
-                }
-
-                requestAnimationFrame(animateParticles);
-            }
-
-            /* 3. SOBRE INTERACTIVO */
-            const envelopeOverlay = document.getElementById('envelope-overlay');
-            const openBtn = document.getElementById('open-invitation-btn');
-            const openSealBtn = document.getElementById('open-seal-btn');
-            const showCoverBtn = document.getElementById('show-cover-btn');
-
+            /* 2. TELÓN DE ENTRADA */
+            const curtain = document.getElementById('cinema-curtain');
+            const enterBtn = document.getElementById('enter-gala-btn');
             document.body.style.overflow = 'hidden';
 
-            let lastOpenTrigger = 0;
-            function openInvitationAction() {
-                const now = Date.now();
-                if (now - lastOpenTrigger < 350) return;
-                lastOpenTrigger = now;
-
-                envelopeOverlay.classList.add('is-opened');
+            function enterInvitation() {
+                curtain.classList.add('is-dismissed');
                 document.body.style.overflow = '';
-                triggerGoldBurst();
-                startInvitationMusic(false);
+                triggerSparkBurst();
+                startMusic(false);
             }
+            enterBtn.addEventListener('click', enterInvitation);
 
-            openBtn.addEventListener('click', openInvitationAction);
-            openSealBtn.addEventListener('click', openInvitationAction);
+            /* 3. BARRA DE PROGRESO + SCROLL REVEAL */
+            const progressBar = document.getElementById('read-progress');
+            window.addEventListener('scroll', () => {
+                const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+                const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+                progressBar.style.transform = `scaleX(${ratio})`;
+            }, { passive: true });
 
-            showCoverBtn.addEventListener('click', () => {
-                envelopeOverlay.classList.remove('is-opened');
-                document.body.style.overflow = 'hidden';
-            });
-
-            /* 4. FOTO DE PERFIL */
-            const PHOTO_STORAGE_KEY = 'isabel_daniela_graduacion2026_photo';
-            const photoInput = document.getElementById('photo-upload-input');
-            const photoFrameBtn = document.getElementById('photo-frame-btn');
-            const photoCameraBtn = document.getElementById('photo-camera-btn');
-            const photoImg = document.getElementById('graduate-photo-img');
-
-            try {
-                const savedPhoto = localStorage.getItem(PHOTO_STORAGE_KEY);
-                if (savedPhoto) photoImg.src = savedPhoto;
-            } catch (err) {}
-
-            function triggerPhotoPicker() { photoInput.click(); }
-            photoFrameBtn.addEventListener('click', triggerPhotoPicker);
-            photoCameraBtn.addEventListener('click', triggerPhotoPicker);
-
-            photoInput.addEventListener('change', (event) => {
-                const file = event.target.files && event.target.files[0];
-                if (!file) return;
-                if (!file.type.startsWith('image/')) {
-                    showToast('Por favor selecciona un archivo de imagen.');
-                    return;
-                }
-                const reader = new FileReader();
-                reader.onload = function (e) {
-                    const img = new Image();
-                    img.onload = function () {
-                        const maxSize = 480;
-                        const offCanvas = document.createElement('canvas');
-                        const side = Math.min(img.width, img.height);
-                        const sx = (img.width - side) / 2;
-                        const sy = (img.height - side) / 2;
-                        offCanvas.width = maxSize;
-                        offCanvas.height = maxSize;
-                        offCanvas.getContext('2d').drawImage(img, sx, sy, side, side, 0, 0, maxSize, maxSize);
-                        const compressed = offCanvas.toDataURL('image/jpeg', 0.88);
-                        photoImg.src = compressed;
-                        try {
-                            localStorage.setItem(PHOTO_STORAGE_KEY, compressed);
-                            showToast('Foto actualizada y guardada');
-                        } catch (err) {
-                            showToast('Foto cargada en la invitación');
+            const revealEls = document.querySelectorAll('.reveal-section');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
                         }
-                    };
-                    img.src = e.target.result;
-                };
-                reader.readAsDataURL(file);
-            });
-
-            /* 5. NAVEGACIÓN POR PESTAÑAS */
-            const tabButtons = document.querySelectorAll('.nav-tab');
-            const tabPanels = document.querySelectorAll('.tab-panel');
-
-            function switchTab(targetName) {
-                tabButtons.forEach((btn) => {
-                    const isActive = btn.dataset.tab === targetName;
-                    btn.classList.toggle('active', isActive);
-                    btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
-                });
-                tabPanels.forEach((panel) => {
-                    panel.classList.toggle('active', panel.id === `panel-${targetName}`);
-                });
+                    });
+                }, { threshold: 0.14 });
+                revealEls.forEach((el) => observer.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('is-visible'));
             }
 
-            tabButtons.forEach((btn) => {
-                btn.addEventListener('click', () => switchTab(btn.dataset.tab));
-            });
-
-            /* 6. MODAL TARJETA */
+            /* 4. MODAL TARJETA */
             const cardModal = document.getElementById('card-modal');
-            const openCardBtn1 = document.getElementById('open-card-modal-btn');
-            const openCardBtn2 = document.getElementById('open-card-text-btn');
+            const openCardBtn = document.getElementById('open-card-modal-btn');
             const closeCardBtn = document.getElementById('close-card-modal');
 
-            function openCardModal() {
-                if (!cardModal) return;
-                cardModal.classList.remove('hidden');
-                cardModal.classList.add('flex');
+            if (openCardBtn) {
+                openCardBtn.addEventListener('click', () => {
+                    cardModal.classList.remove('hidden');
+                    cardModal.classList.add('flex');
+                });
             }
-            function closeCardModal() {
-                if (!cardModal) return;
+            function closeModal() {
                 cardModal.classList.add('hidden');
                 cardModal.classList.remove('flex');
             }
-            if (openCardBtn1) openCardBtn1.addEventListener('click', openCardModal);
-            if (openCardBtn2) openCardBtn2.addEventListener('click', openCardModal);
-            if (closeCardBtn) closeCardBtn.addEventListener('click', closeCardModal);
-            if (cardModal) cardModal.addEventListener('click', (e) => { if (e.target === cardModal) closeCardModal(); });
+            if (closeCardBtn) closeCardBtn.addEventListener('click', closeModal);
+            if (cardModal) cardModal.addEventListener('click', (e) => { if (e.target === cardModal) closeModal(); });
 
-            /* 7. CUENTA REGRESIVA (20 DIC 2026, 18:00 UTC-4) */
-            const targetDate = new Date('2026-12-20T18:00:00-04:00').getTime();
+            /* 5. CUENTA REGRESIVA (20 DIC 2026, 18:00 UTC-4) */
+            const targetTime = new Date('2026-12-20T18:00:00-04:00').getTime();
             const elDays = document.getElementById('cd-days');
             const elHours = document.getElementById('cd-hours');
             const elMinutes = document.getElementById('cd-minutes');
@@ -978,7 +620,7 @@
             const elStatus = document.getElementById('countdown-status');
 
             function updateCountdown() {
-                const diff = targetDate - Date.now();
+                const diff = targetTime - Date.now();
                 if (diff <= 0) {
                     elDays.textContent = elHours.textContent = elMinutes.textContent = elSeconds.textContent = '00';
                     elStatus.classList.remove('hidden');
@@ -992,142 +634,164 @@
             updateCountdown();
             setInterval(updateCountdown, 1000);
 
-            /* 8. CÓDIGO QR GOOGLE MAPS */
+            /* 6. CÓDIGO QR GOOGLE MAPS */
             const MAPS_EXACT_URL = 'https://www.google.com/maps/search/?api=1&query=Sal%C3%B3n+Los+Jardines+Santa+Cruz+Bolivia';
 
             function renderLocationQR() {
-                const qrContainer = document.getElementById('location-qrcode');
-                if (!qrContainer) return;
+                const container = document.getElementById('location-qrcode');
+                if (!container) return;
                 try {
-                    qrContainer.innerHTML = '';
+                    container.innerHTML = '';
                     if (typeof QRCode !== 'undefined') {
-                        new QRCode(qrContainer, {
+                        new QRCode(container, {
                             text: MAPS_EXACT_URL,
-                            width: 148,
-                            height: 148,
-                            colorDark: '#3f0817',
+                            width: 146,
+                            height: 146,
+                            colorDark: '#27050f',
                             colorLight: '#ffffff',
                             correctLevel: QRCode.CorrectLevel.M
                         });
                     } else {
-                        renderFallbackQR(qrContainer);
+                        renderFallbackQR(container);
                     }
                 } catch (err) {
-                    renderFallbackQR(qrContainer);
+                    renderFallbackQR(container);
                 }
             }
 
             function renderFallbackQR(container) {
                 const img = document.createElement('img');
-                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=148x148&color=3f0817&bgcolor=ffffff&data=${encodeURIComponent(MAPS_EXACT_URL)}`;
+                img.src = `https://api.qrserver.com/v1/create-qr-code/?size=146x146&color=27050f&bgcolor=ffffff&data=${encodeURIComponent(MAPS_EXACT_URL)}`;
                 img.alt = 'Código QR de ubicación en Google Maps';
-                img.className = 'w-[148px] h-[148px] rounded-md';
+                img.className = 'w-[146px] h-[146px] rounded-md';
                 container.appendChild(img);
             }
 
-            /* 9. MÚSICA DE FONDO */
+            /* 7. MÚSICA DE FONDO + DISCO VINILO */
             const bgMusic = document.getElementById('bg-music');
-            const musicToggleBtn = document.getElementById('music-toggle-btn');
-            const musicBtnLabel = document.getElementById('music-btn-label');
-            let isMusicPlaying = false;
-            let userPausedManually = false;
+            const musicFab = document.getElementById('music-fab');
+            let isPlaying = false;
+            let manuallyPaused = false;
 
             if (bgMusic) {
                 bgMusic.volume = 0.75;
-                bgMusic.addEventListener('playing', () => { updateMusicUI(true); removeAutoplayUnlockListeners(); });
-                bgMusic.addEventListener('pause', () => updateMusicUI(false));
-                bgMusic.addEventListener('error', () => updateMusicUI(false));
+                bgMusic.addEventListener('playing', () => setMusicState(true));
+                bgMusic.addEventListener('pause', () => setMusicState(false));
             }
 
-            function updateMusicUI(playing) {
-                isMusicPlaying = playing;
-                if (!musicToggleBtn || !musicBtnLabel) return;
-                musicToggleBtn.classList.toggle('is-playing', playing);
-                musicBtnLabel.textContent = playing ? 'Sonando' : 'Música';
-                musicToggleBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+            function setMusicState(playing) {
+                isPlaying = playing;
+                musicFab.classList.toggle('is-playing', playing);
+                musicFab.setAttribute('aria-pressed', playing ? 'true' : 'false');
             }
 
-            function removeAutoplayUnlockListeners() {
-                ['click', 'touchend', 'keydown'].forEach((evt) => {
-                    document.removeEventListener(evt, unlockAutoplayOnGesture, true);
-                });
-            }
-
-            function startInvitationMusic(showFeedback) {
+            function startMusic(showFeedback) {
                 if (!bgMusic) return;
-                userPausedManually = false;
+                manuallyPaused = false;
                 bgMusic.muted = false;
-                bgMusic.volume = 0.75;
                 const p = bgMusic.play();
                 if (p && typeof p.then === 'function') {
                     p.then(() => {
-                        updateMusicUI(true);
-                        removeAutoplayUnlockListeners();
-                        if (showFeedback) showToast('♪ Música activada');
+                        setMusicState(true);
+                        if (showFeedback) showToast('♪ Música sonando');
                     }).catch(() => {
-                        updateMusicUI(false);
+                        setMusicState(false);
                         if (showFeedback) showToast('Toca de nuevo para activar la música');
                     });
                 }
             }
 
-            function pauseInvitationMusic(showFeedback) {
-                userPausedManually = true;
-                removeAutoplayUnlockListeners();
+            function pauseMusic(showFeedback) {
+                manuallyPaused = true;
                 if (bgMusic) bgMusic.pause();
-                updateMusicUI(false);
+                setMusicState(false);
                 if (showFeedback) showToast('Música pausada');
             }
 
-            function attemptAutoPlay() {
-                if (!bgMusic || userPausedManually || isMusicPlaying) return;
-                bgMusic.muted = false;
-                bgMusic.volume = 0.75;
-                const p = bgMusic.play();
-                if (p && typeof p.then === 'function') {
-                    p.then(() => { updateMusicUI(true); removeAutoplayUnlockListeners(); }).catch(() => {});
+            musicFab.addEventListener('click', () => {
+                if (isPlaying || (bgMusic && !bgMusic.paused)) {
+                    pauseMusic(true);
+                } else {
+                    startMusic(true);
+                }
+            });
+
+            /* 8. DESTELLOS DORADOS SUTILES */
+            const canvas = document.getElementById('gala-sparks');
+            const ctx = canvas.getContext('2d');
+            let sparks = [];
+            let burst = [];
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+
+            function initSparks() {
+                sparks = [];
+                const count = Math.min(26, Math.max(12, Math.floor(window.innerWidth / 34)));
+                for (let i = 0; i < count; i++) {
+                    sparks.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        r: Math.random() * 1.8 + 0.6,
+                        vx: (Math.random() - 0.5) * 0.18,
+                        vy: -(Math.random() * 0.32 + 0.1),
+                        alpha: Math.random() * 0.48 + 0.15,
+                        phase: Math.random() * Math.PI * 2
+                    });
                 }
             }
 
-            function unlockAutoplayOnGesture(e) {
-                if (userPausedManually || isMusicPlaying) { removeAutoplayUnlockListeners(); return; }
-                if (musicToggleBtn && musicToggleBtn.contains(e.target)) return;
-                startInvitationMusic(false);
+            function triggerSparkBurst() {
+                const cx = canvas.width / 2;
+                const cy = canvas.height / 2;
+                const colors = ['#faefc9', '#d4af37', '#ffffff', '#a82648'];
+                for (let i = 0; i < 70; i++) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = Math.random() * 6 + 1.8;
+                    burst.push({
+                        x: cx, y: cy,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed - 1.5,
+                        size: Math.random() * 3.8 + 1.8,
+                        color: colors[Math.floor(Math.random() * colors.length)],
+                        alpha: 1,
+                        decay: Math.random() * 0.016 + 0.01
+                    });
+                }
             }
 
-            ['click', 'touchend', 'keydown'].forEach((evt) => {
-                document.addEventListener(evt, unlockAutoplayOnGesture, true);
-            });
-
-            attemptAutoPlay();
-            if (bgMusic) {
-                bgMusic.addEventListener('loadeddata', attemptAutoPlay, { once: true });
-                bgMusic.addEventListener('canplay', attemptAutoPlay, { once: true });
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = 0; i < sparks.length; i++) {
+                    const s = sparks[i];
+                    s.x += s.vx; s.y += s.vy; s.phase += 0.022;
+                    if (s.y < -10) { s.y = canvas.height + 10; s.x = Math.random() * canvas.width; }
+                    const a = s.alpha * (0.5 + 0.5 * Math.sin(s.phase));
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(235, 210, 145, ${a.toFixed(3)})`;
+                    ctx.fill();
+                }
+                for (let i = burst.length - 1; i >= 0; i--) {
+                    const b = burst[i];
+                    b.x += b.vx; b.y += b.vy; b.vy += 0.08; b.alpha -= b.decay;
+                    if (b.alpha <= 0) { burst.splice(i, 1); continue; }
+                    ctx.globalAlpha = Math.max(0, b.alpha);
+                    ctx.fillStyle = b.color;
+                    ctx.fillRect(b.x, b.y, b.size, b.size);
+                    ctx.globalAlpha = 1;
+                }
+                requestAnimationFrame(animate);
             }
 
-            if (musicToggleBtn) {
-                musicToggleBtn.style.touchAction = 'manipulation';
-                musicToggleBtn.addEventListener('click', () => {
-                    if (isMusicPlaying || (bgMusic && !bgMusic.paused)) {
-                        pauseInvitationMusic(true);
-                    } else {
-                        startInvitationMusic(true);
-                    }
-                });
-            }
-
-            /* 10. INIT */
-            window.addEventListener('resize', () => {
-                resizeCanvas();
-                initAmbientParticles();
-            });
-
+            window.addEventListener('resize', () => { resizeCanvas(); initSparks(); });
             window.onload = function () {
                 resizeCanvas();
-                initAmbientParticles();
-                animateParticles();
+                initSparks();
+                animate();
                 renderLocationQR();
-                attemptAutoPlay();
             };
         })();
     </script>
